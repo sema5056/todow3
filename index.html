@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo TypeScript</title>
+</head>
+<body>
+
+<h1>Todo List</h1>
+
+<input id="taskInput" type="text" placeholder="Новая задача">
+<button id="addButton">Добавить</button>
+
+<div>
+    <button data-filter="all">Все</button>
+    <button data-filter="active">Активные</button>
+    <button data-filter="completed">Выполненные</button>
+</div>
+
+<p id="counter">Осталось: 0 задач</p>
+
+<ul id="taskList"></ul>
+
+<button id="deleteCompleted">Удалить выполненные</button>
+
+<script type="module" src="./dist/todo.js"></script>
+</body>
+</html>
